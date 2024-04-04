@@ -36,6 +36,5 @@ The below screenshots show the number of clicks that happened on the page, givin
 
 [Heatmap Screenshot](heatmap_screenshot.png)
 <img width="468" alt="image" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-narendrachn/assets/109662555/9dd48bfb-8deb-4e54-8c51-8b728d80b840">
-[Heatmap Screenshot](heatmap_screenshot1.png)
 <img width="468" alt="image" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-narendrachn/assets/109662555/5e29cd1b-5a5d-44da-a029-1d415bb46212">
 
