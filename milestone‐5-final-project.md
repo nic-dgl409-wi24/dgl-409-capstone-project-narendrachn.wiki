@@ -6,9 +6,13 @@
 • Maintain design consistency,
 
 • Minimize the navigation bar menu items,
+
 • Can add login or sign-up page for user security,
+
 • responsive for mobile as it intended for the delivery driver.
+
 • Hide hero image or banner image when scrolling to give content more priority and
+
 • sticky navigation on top.
 
 
