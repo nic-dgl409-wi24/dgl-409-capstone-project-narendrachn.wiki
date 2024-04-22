@@ -2,7 +2,9 @@
 
 ## Feedback from Peers:
 • Match the color from header to footer (before I am using different colors for content and other parts),
+
 • Maintain design consistency,
+
 • Minimize the navigation bar menu items,
 • Can add login or sign-up page for user security,
 • responsive for mobile as it intended for the delivery driver.
